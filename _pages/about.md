@@ -22,13 +22,13 @@ I am currently a **Research Fellow** at Nanyang Technological University (NTU), 
 
 ## Publications <span style="font-size:small;">[[Google Scholar](https://scholar.google.com/citations?user=bSksaBYAAAAJ&hl=zh-CN)]</span>
 \* Equal Contribution \# Corresponding Author 
-- *[NeurIPS 2026]* **[Language Models Demand New Computer Science](https://github.com/ShuxinLi-Info/ShuxinLi-Info.github.io/blob/main/files/CSLM_NeurIPS2026.pdf)**
+- *[NeurIPS 2026]* **[Language Models Demand New Computer Science](https://shuxinli-info.github.io/files/CSLM_NeurIPS2026.pdf)** 
   <br/>
   Chang Yang, Xinrun Wang, **<u>Shuxin Li</u>**, Qinggang Zhang, Huachi Zhou, Zhuoyi Lin, Bo Li, Xiao Huang
   <br/>
   *Proceedings of the 40th Annual Conference on Neural Information Processing Systems (NeurIPS'26), Position Paper Track*
   
-- *[KDD 2026]* **[GraphChase: A Platform and Benchmark for Urban Network Security Games](https://github.com/ShuxinLi-Info/ShuxinLi-Info.github.io/blob/main/files/GraphChase-%20A%20Platform%20and%20Benchmark%20for%20Urban%20Network%20Security%20Games.pdf)**
+- *[KDD 2026]* **[GraphChase: A Platform and Benchmark for Urban Network Security Games](https://ShuxinLi-Info.github.io/files/GraphChase-%20A%20Platform%20and%20Benchmark%20for%20Urban%20Network%20Security%20Games.pdf)**
   <br/>
   Shuxin Zhuang\*, **<u>Shuxin Li</u>\***, Tianji Yang, Muheng Li, Xianjie Shi, Bo An, Youzhi Zhang
   <br/>
