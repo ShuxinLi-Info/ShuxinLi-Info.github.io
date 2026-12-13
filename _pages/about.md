@@ -19,7 +19,7 @@ I am currently a **Research Fellow** at Nanyang Technological University (NTU), 
 ## Publications <span style="font-size:small;">[[Google Scholar](https://scholar.google.com/citations?user=bSksaBYAAAAJ&hl=zh-CN)]</span>
 \* Equal Contribution \# Corresponding Author 
 
-###2027
+### 2027
 
 - <span class="venue aiconf">AAAI 2027</span> **CARVE: An Efficient Exact Solver for Network Dismantling.**
   <br/>
@@ -45,7 +45,7 @@ I am currently a **Research Fellow** at Nanyang Technological University (NTU), 
   <br/>
   *Proceedings of the 41st AAAI Conference on Artificial Intelligence (AAAI'27)*
 
-###2026
+### 2026
 
 - <span class="venue ml">NeurIPS 2026</span> **[Language Models Demand New Computer Science](https://shuxinli-info.github.io/files/CSLM_NeurIPS2026.pdf)** 
   <br/>
@@ -77,7 +77,7 @@ I am currently a **Research Fellow** at Nanyang Technological University (NTU), 
   <br/>
   *Proceedings of the 40th AAAI Conference on Artificial Intelligence (AAAI'26)*
 
-###Before 2025
+### Before 2025
 
 - <span class="venue mas">AAMAS 2024</span> **[Grasper: A Generalist Pursuer for Pursuit-evasion Problems](https://shuxinli-info.github.io/files/Grasper%20A%20Generalist%20Pursuer%20for%20Pursuit-Evasion%20Problems.pdf) 
  [[Supplement]](https://shuxinli-info.github.io/files/Supplemental_Grasper%20A%20Generalist%20Pursuer%20for%20Pursuit-Evasion%20Problems.pdf)**
