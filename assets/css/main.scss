@@ -59,10 +59,21 @@
 .news-date { font-weight: 600; color: $primary-color; margin-right: .5em; }
 details summary { cursor: pointer; color: $primary-color; margin: .5em 0; }
 /* 按会议类型分组配色 */
-.venue.ai      { background: #1f3a68; }  /* AAAI / IJCAI：主色海军蓝 */
+.venue.aiconf      { background: #1f3a68; }  /* AAAI / IJCAI：主色海军蓝 */
 .venue.ml      { background: #6a4c93; }  /* NeurIPS / ICML / ICLR：紫 */
 .venue.mas     { background: #2a7f62; }  /* AAMAS：墨绿 */
 .venue.dm      { background: #c27c0e; }  /* KDD：琥珀 */
 .venue.journal { background: #5b6770; }  /* TMLR / CAAI AIR / JBS 等期刊：灰 */
 .venue.other   { background: #8a9199; }  /* BIBM 等其他会议：浅灰 */
+
+
+/* 论文年份小标题 + 分割线 */
+.page__content h3 {
+  font-size: 1.05em;
+  font-style: italic;
+  color: $primary-color;
+  border-bottom: 1px solid mix(#fff, $primary-color, 75%);
+  padding-bottom: .25em;
+  margin: 1.6em 0 .8em;
+}
 
