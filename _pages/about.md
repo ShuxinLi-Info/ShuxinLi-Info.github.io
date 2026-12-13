@@ -1,4 +1,4 @@
----
+<img width="468" height="28" alt="image" src="https://github.com/user-attachments/assets/8a0f51a4-0238-4cfc-908d-4cfd3f037bee" />---
 permalink: /
 # title: ""
 # excerpt: "About me"
@@ -22,6 +22,30 @@ I am currently a **Research Fellow** at Nanyang Technological University (NTU), 
 
 ## Publications <span style="font-size:small;">[[Google Scholar](https://scholar.google.com/citations?user=bSksaBYAAAAJ&hl=zh-CN)]</span>
 \* Equal Contribution \# Corresponding Author 
+- *[AAAI 2027]* **[CARVE: An Efficient Exact Solver for Network Dismantling.]**
+  <br/>
+  Jingrui Wang, **<u>Shuxin Li</u>**, Chang Yang, Xinrun Wang, Zhen Wang
+  <br/>
+  *Proceedings of the 41st AAAI Conference on Artificial Intelligence (AAAI'27)*
+
+- *[AAAI 2027]* **[PlanPO: Group Planning-Aware Policy Optimization for Multi-Turn Agentic LLMs.]**
+  <br/>
+  Dayang Liang, Liyuan He, Xuan Feng, **<u>Shuxin Li</u>**, Bo An, Yunlong Liu
+  <br/>
+  *Proceedings of the 41st AAAI Conference on Artificial Intelligence (AAAI'27)*
+
+- *[AAAI 2027]* **[Routing by Features, Not Clients: Feature-Driven Mixture of Experts for Federated LLM Fine-Tuning.]**
+  <br/>
+  Muyuan Yang, Ming Hu, Fei Gao, Che Pei-Lun, **<u>Shuxin Li</u>**, Xiang Fu, Bo Ding, Huaimin Wang
+  <br/>
+  *Proceedings of the 41st AAAI Conference on Artificial Intelligence (AAAI'27)*
+
+- *[AAAI 2027]* **[DACE: Dynamic and Adaptive Concept Erasure for Text-to-Image Diffusion Models.]**
+  <br/>
+  Renyang Liu, Shenyang Wei, Yongliang Wu, Wenbin Guo, Li Tang, Tingchao Fu, **<u>Shuxin Li</u>**, Wei Zhou.
+  <br/>
+  *Proceedings of the 41st AAAI Conference on Artificial Intelligence (AAAI'27)*
+  
 - *[NeurIPS 2026]* **[Language Models Demand New Computer Science](https://shuxinli-info.github.io/files/CSLM_NeurIPS2026.pdf)** 
   <br/>
   Chang Yang, Xinrun Wang, **<u>Shuxin Li</u>**, Qinggang Zhang, Huachi Zhou, Zhuoyi Lin, Bo Li, Xiao Huang
