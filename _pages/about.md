@@ -22,6 +22,9 @@ I am currently a **Research Fellow** at Nanyang Technological University (NTU), 
 
 ## Publications <span style="font-size:small;">[[Google Scholar](https://scholar.google.com/citations?user=bSksaBYAAAAJ&hl=zh-CN)]</span>
 \* Equal Contribution \# Corresponding Author 
+
+***2027***
+
 - *[AAAI 2027]* **CARVE: An Efficient Exact Solver for Network Dismantling.**
   <br/>
   Jingrui Wang, **<u>Shuxin Li</u>**, Chang Yang, Xinrun Wang, Zhen Wang
@@ -45,7 +48,9 @@ I am currently a **Research Fellow** at Nanyang Technological University (NTU), 
   Renyang Liu, Shenyang Wei, Yongliang Wu, Wenbin Guo, Li Tang, Tingchao Fu, **<u>Shuxin Li</u>**, Wei Zhou.
   <br/>
   *Proceedings of the 41st AAAI Conference on Artificial Intelligence (AAAI'27)*
-  
+
+***2026***
+
 - *[NeurIPS 2026]* **[Language Models Demand New Computer Science](https://shuxinli-info.github.io/files/CSLM_NeurIPS2026.pdf)** 
   <br/>
   Chang Yang, Xinrun Wang, **<u>Shuxin Li</u>**, Qinggang Zhang, Huachi Zhou, Zhuoyi Lin, Bo Li, Xiao Huang
@@ -75,6 +80,8 @@ I am currently a **Research Fellow** at Nanyang Technological University (NTU), 
   Shuxin Zhuang, Linjian Meng, **<u>Shuxin Li</u>**, Minming Li, Youzhi Zhang.
   <br/>
   *Proceedings of the 40th AAAI Conference on Artificial Intelligence (AAAI'26)*
+
+***Before 2025***
 
 - *[AAMAS 2024]* **[Grasper: A Generalist Pursuer for Pursuit-evasion Problems](https://shuxinli-info.github.io/files/Grasper%20A%20Generalist%20Pursuer%20for%20Pursuit-Evasion%20Problems.pdf) 
  [[Supplement]](https://shuxinli-info.github.io/files/Supplemental_Grasper%20A%20Generalist%20Pursuer%20for%20Pursuit-Evasion%20Problems.pdf)**
