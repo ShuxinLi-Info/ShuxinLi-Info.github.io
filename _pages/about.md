@@ -11,9 +11,8 @@ redirect_from:
 I am currently a **Research Fellow** at Nanyang Technological University (NTU), Singapore, working with [Prof. Bo An](https://personal.ntu.edu.sg/boan/). I received my Ph.D. degree in Computer Science from Nanyang Technological University, where I was also supervised by Prof. Bo An. Prior to that, I obtained my M.Eng. degree from Tianjin University under the supervision of [Prof. Xiaohong Li](https://cic.tju.edu.cn/faculty/lxh/index-english.html) and [Prof. Jianye Hao](http://www.icdai.org/jianye.html), and my B.Eng. degree from Jiangnan University. My research lies at the intersection of **game theory**, **multi-agent systems**, and **security**. I develop scalable algorithms for strategic decision-making in adversarial environments, from security games and pursuit-evasion to the safety of LLM-based agents.
 
 ## Research Interests
-- (Security) Game Theory Algorithm
-- Multi-Agent Reinforcement Learning
-- In-Context Learning for Games
+- (Security) Game Theory
+- Multi-Agent Systems Safety
 - (LLM-based) Agent-based Modeling
 
 ## Publications <span style="font-size:small;">[[Google Scholar](https://scholar.google.com/citations?user=bSksaBYAAAAJ&hl=zh-CN)]</span>
@@ -174,11 +173,6 @@ I am currently a **Research Fellow** at Nanyang Technological University (NTU), 
   
 <!-- ## Book -->
 
-
-## Invited Talks
-- “[Solving Large-scale Pursuit-evasion Games using Pre-trained Strategies](https://www.bilibili.com/video/BV15P4y1q7fU/?spm_id_from=333.1387.collection.video_card.click&vd_source=52ddf949c8fc59f6a289cc41a0a24839)”, RLChina The 34th Session of the Thesis Symposium, 27 Dec. 2022. 
-
-
 ## Professional Services
 - Conference Organization
   - Workflow Chair, IJCAI 2027
@@ -192,6 +186,10 @@ I am currently a **Research Fellow** at Nanyang Technological University (NTU), 
   - AISTATS 2025, 2026
   - AAMAS 2025, 2027
   - ECAI 2025
+ 
+## Invited Talks
+- “[Solving Large-scale Pursuit-evasion Games using Pre-trained Strategies](https://www.bilibili.com/video/BV15P4y1q7fU/?spm_id_from=333.1387.collection.video_card.click&vd_source=52ddf949c8fc59f6a289cc41a0a24839)”, RLChina The 34th Session of the Thesis Symposium, 27 Dec. 2022. 
+
 
 
 
