@@ -21,13 +21,13 @@ I am currently a **Research Fellow** at Nanyang Technological University (NTU), 
 
 ***2027***
 
-- *[AAAI 2027]* **CARVE: An Efficient Exact Solver for Network Dismantling.**
+- <span class="venue">AAAI 2027</span> **CARVE: An Efficient Exact Solver for Network Dismantling.**
   <br/>
   Jingrui Wang, **<u>Shuxin Li</u>**, Chang Yang, Xinrun Wang, Zhen Wang
   <br/>
   *Proceedings of the 41st AAAI Conference on Artificial Intelligence (AAAI'27)*
 
-- *[AAAI 2027]* **PlanPO: Group Planning-Aware Policy Optimization for Multi-Turn Agentic LLMs.**
+- <span class="venue">AAAI 2027</span> **PlanPO: Group Planning-Aware Policy Optimization for Multi-Turn Agentic LLMs.**
   <br/>
   Dayang Liang, Liyuan He, Xuan Feng, **<u>Shuxin Li</u>**, Bo An, Yunlong Liu
   <br/>
