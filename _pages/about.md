@@ -77,7 +77,7 @@ I am currently a **Research Fellow** at Nanyang Technological University (NTU), 
   <br/>
   *Proceedings of the 40th AAAI Conference on Artificial Intelligence (AAAI'26)*
 
-### Before 2025
+### 2024
 
 - <span class="venue mas">AAMAS 2024</span> **[Grasper: A Generalist Pursuer for Pursuit-evasion Problems](https://shuxinli-info.github.io/files/Grasper%20A%20Generalist%20Pursuer%20for%20Pursuit-Evasion%20Problems.pdf) 
  [[Supplement]](https://shuxinli-info.github.io/files/Supplemental_Grasper%20A%20Generalist%20Pursuer%20for%20Pursuit-Evasion%20Problems.pdf)**
@@ -105,6 +105,8 @@ I am currently a **Research Fellow** at Nanyang Technological University (NTU), 
   *Proceedings of the 33rd International Joint Conference on Artificial Intelligence (IJCAI'24), pp.265-273.
   Previous version appears as Proceedings of the 23rd International Conference on Autonomous Agents and Multi-Agent Systems (AAMAS'24 EA), pp.2552-2554.*
 
+### 2023
+
 - <span class="venue ml">ICLR 2023</span> **[Population-size-aware Policy Optimization for Mean-field Games](https://shuxinli-info.github.io/files/Population-size-Aware%20Policy%20Optimization%20for%20Mean-Field%20Games.pdf)**
   <br/>
   Pengdeng Li, Xinrun Wang, **<u>Shuxin Li</u>**, Hau Chan, Bo An
@@ -122,7 +124,9 @@ I am currently a **Research Fellow** at Nanyang Technological University (NTU), 
   **<u>Shuxin Li</u>**, Youzhi Zhang, Xinrun Wang, Wanqi Xue, Bo An
   <br/>
   *CAAI Artificial Intelligence Research, 2023, 2:9150023*
-  
+
+### 2021
+
 - <span class="venue aiconf">IJCAI 2021</span> **[CFR-MIX: Solving Imperfect Information Extensive-form Games with Combinatorial Action Space](https://shuxinli-info.github.io/files/CFR-MIX%20Solving%20Imperfect%20Information%20Extensive-Form%20Games%20with%20Combinatorial%20Action%20Space.pdf)**
   <br/>
  **<u>Shuxin Li</u>**, Youzhi Zhang, Xinrun Wang, Wanqi Xue, Bo An
@@ -141,6 +145,7 @@ I am currently a **Research Fellow** at Nanyang Technological University (NTU), 
   <br/>
   *Proceedings of the 20th International Conference on Autonomous Agents and Multi-Agent Systems (AAMAS'21) pp.314-322*
 
+### 2017
 - <span class="venue aiconf">IJCAI 2017</span> **[Defending against Man-in-the-middle Attack in Repeated Games](https://shuxinli-info.github.io/files/Defending%20Against%20Man-In-The-Middle%20Attack%20in%20Repeated%20Games.pdf)**
   <br/>
   **<u>Shuxin Li</u>**, Xiaohong Li, Jianye Hao, Bo An, Zhiyong Feng, Kangjie Chen, Chengwei Zhang
@@ -158,6 +163,8 @@ I am currently a **Research Fellow** at Nanyang Technological University (NTU), 
   Chengwei Zhang, Xiaohong Li, **<u>Shuxin Li</u>**, Zhiyong Feng
   <br/>
   *Journal of Biomedical Semantics, 2017, 8(1):31*
+
+### 2016
 
 - <span class="venue other">BIBM 2016</span> **[Dynamic Analysis of Cell Interactions in Biological Environments under Multiagent Social Learning Framework](https://shuxinli-info.github.io/files/Dynamic%20Analysis%20of%20Cell%20interactions%20in%20Biological%20Environments%20under%20Multiagent%20Social%20Learning%20Framework.pdf)**
   <br/>
