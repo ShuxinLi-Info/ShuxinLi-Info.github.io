@@ -92,7 +92,7 @@ I am currently a **Research Fellow** at Nanyang Technological University (NTU), 
 
 - *[ICML 2024]* **[Configurable Mirror Descent: Towards a Unification of Decision Making](https://shuxinli-info.github.io/files/Configurable%20Mirror%20Descent-%20Towards%20a%20Unification%20of%20Decision%20Making.pdf)**
   <br/>
-  Pengdeng Li, **<u>Shuxin Li</u>\***, Chang Yang\*, Xinrun Wang, Shuyue Hu, Xiao Huang, Hau Chan, Bo An
+  Pengdeng Li, **<u>Shuxin Li</u>**, Chang Yang, Xinrun Wang, Shuyue Hu, Xiao Huang, Hau Chan, Bo An
   <br/>
   *Proceedings of the 41st International Conference on Machine Learning (ICML'24), pp.28164-28203*
 
