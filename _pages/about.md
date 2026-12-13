@@ -177,7 +177,18 @@ I am currently a **Research Fellow** at Nanyang Technological University (NTU), 
 
 
 ## Professional Services
-- Conference Reviewer for NeurIPS 2022 D&B Track, NeurIPS 2024, NeurIPS 2025, ICML 2025, ICLR 2025, IJCAI 2025, AISTATS 2025, AAMAS 2025, ECAI 2025
+- Conference Organization
+  - Workflow Chair, IJCAI 2027
+  - Program Committee Facilitator, ICAIF 2025
+- Program Committee Member / Reviewer
+  - ICML 2025, 2026, 2027
+  - ICLR 2025, 2026, 2027
+  - NeurIPS 2022 D&B Track, 2024, 2025
+  - IJCAI 2025, 2026
+  - AAAI 2026, 2027
+  - AISTATS 2025, 2026
+  - AAMAS 2025, 2027
+  - ECAI 2025
 
 
 
