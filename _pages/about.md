@@ -73,7 +73,7 @@ I am currently a **Research Fellow** at Nanyang Technological University (NTU), 
   <br/>
   Zhijian Gao, **<u>Shuxin Li</u>\#**, Bo An.
   <br/>
-  *Proceedings of the 25th International Joint Conference on Autonomous Agents and Multi-Agent Systems (AAMAS'26)*
+  *Proceedings of the 25th International Conference on Autonomous Agents and Multi-Agent Systems (AAMAS'26)*
   
 - *[AAAI 2026]* **[Tree-based Stochastic Optimization for Solving Large-scale Urban Network Security Games](https://arxiv.org/pdf/2511.10072)**
   <br/>
@@ -100,14 +100,14 @@ I am currently a **Research Fellow** at Nanyang Technological University (NTU), 
   <br/>
   Pengdeng Li, **<u>Shuxin Li</u>**, Chang Yang, Xinrun Wang, Xiao Huang, Hau Chan, Bo An
   <br/>
-  *Proceeding of the 33rd International Joint Conference on Artificial Intelligence (IJCAI'24), pp.139-147*
+  *Proceedings of the 33rd International Joint Conference on Artificial Intelligence (IJCAI'24), pp.139-147*
 
 - *[IJCAI 2024]* **[Reinforcement Nash Equilibrium Solver](https://shuxinli-info.github.io/files/Reinforcement%20Nash%20Equilibrium%20Solver.pdf)**
   <br/>
   Xinrun Wang\*, Chang Yang\*, **<u>Shuxin Li</u>**, Pengdeng Li, Xiao Huang, Hau Chan, Bo An
   <br/>
-  *Proceedings of the 23rd International Conference on Autonomous Agents and Multi-Agent Systems (AAMAS'24 EA), pp.2552-2554.
-  Previous version appears as Proceedings of the 33rd International Joint Conference on Artificial Intelligence (IJCAI'24), pp.265-273*
+  *Proceedings of the 33rd International Joint Conference on Artificial Intelligence (IJCAI'24), pp.265-273.
+  Previous version appears as Proceedings of the 23rd International Conference on Autonomous Agents and Multi-Agent Systems (AAMAS'24 EA), pp.2552-2554.*
 
 - *[ICLR 2023]* **[Population-size-aware Policy Optimization for Mean-field Games](https://shuxinli-info.github.io/files/Population-size-Aware%20Policy%20Optimization%20for%20Mean-Field%20Games.pdf)**
   <br/>
