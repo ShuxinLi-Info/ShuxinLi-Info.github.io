@@ -39,3 +39,22 @@
 @import "vendor/font-awesome/brands";
 @import "vendor/magnific-popup/magnific-popup";
 @import "print";
+
+/* ===== Custom styles ===== */
+.venue {
+  display: inline-block; padding: 1px 8px; margin-right: 6px;
+  border-radius: 4px; font-size: .72em; font-weight: 600;
+  color: #fff; background: $primary-color; vertical-align: middle;
+}
+.venue.sec { background: #a33a2e; }   /* 安全相关论文的红色标签 */
+.pub-btn {
+  display: inline-block; padding: 0 8px; margin: 3px 4px 0 0;
+  border: 1px solid $primary-color; border-radius: 4px; font-size: .72em;
+  color: $primary-color !important; text-decoration: none !important;
+}
+.pub-btn:hover { background: $primary-color; color: #fff !important; }
+.page__content h2 {
+  color: $primary-color; border-bottom: 2px solid $primary-color; padding-bottom: .2em;
+}
+.news-date { font-weight: 600; color: $primary-color; margin-right: .5em; }
+details summary { cursor: pointer; color: $primary-color; margin: .5em 0; }
